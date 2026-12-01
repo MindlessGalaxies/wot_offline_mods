@@ -1,0 +1,1 @@
+The intention of this project is to create a mod for World Of Tanks offline that adds historical, or historically themed names to vehicles, adding history where it's available, or marking a tank as offically fictional where no details can be found.
